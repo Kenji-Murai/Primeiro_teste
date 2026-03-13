@@ -46,7 +46,7 @@ public class Dados {
         sc.close();
     }
     public void mostraDados(){
-        System.out.println("\nDados:");
+        System.out.println("\n---------Dados----------");
         System.out.println("\nNome: "+ getNome());
         System.out.println("\nIdade: "+ getIdade());
         System.out.println("\nCPF: "+ getCpf());
